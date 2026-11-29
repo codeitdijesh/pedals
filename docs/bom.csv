@@ -1,0 +1,10 @@
+Subsystem,Component,Candidate_Part,Status,Notes
+Analog Input,High-Z op-amp input buffer,Texas Instruments OPA1652,Evaluating,"Dual FET-input op amp. Check bias, headroom, and loading."
+Conversion,Audio ADC/DAC codec,Texas Instruments TLV320AIC3204,Evaluating,External codec candidate. Check clocking and interface compatibility.
+Compute,MCU audio development board,Electrosmith Daisy Seed with SDRAM,Evaluating,Onboard audio makes the standalone codec optional for this bring-up path.
+Compute,MCU development board,PJRC Teensy 4.1,Evaluating,Pair with a compatible codec and evaluate a 48 kHz / 24-bit audio path.
+Compute,Embedded Linux development board,Raspberry Pi Zero 2 W,Evaluating,Requires an audio interface and a regulated 5 V rail.
+Bypass,Latching 3PDT footswitch,Taiwan Alpha SF17020F-0302-21R-L,Evaluating,Mechanical true-bypass candidate. Check switching transients and clearance.
+Controls,Linear 10 kΩ potentiometers,Bourns PTV09 series,Evaluating,Panel control candidates. Choose taper and shaft style for the final interface.
+I/O,1/4-inch TS input and output jacks,REAN NYS229,Evaluating,Two mono jacks. Check fit and chassis grounding.
+Mechanical,Die-cast aluminum enclosure,Hammond 1590BB,Evaluating,Check internal clearance with the board and panel hardware in place.
